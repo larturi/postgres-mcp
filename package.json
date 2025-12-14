@@ -1,0 +1,34 @@
+{
+  "name": "postgres-julia-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for read-only PostgreSQL queries on Julia database",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "postgres-julia-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "postgresql",
+    "database",
+    "readonly"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/pg": "^8.11.10",
+    "typescript": "^5.7.2"
+  }
+}
