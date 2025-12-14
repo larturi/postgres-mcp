@@ -21,24 +21,6 @@ npm install
 npm run build
 ```
 
-## Configuración
-
-1. Copia el archivo de ejemplo de variables de entorno:
-
-```bash
-cp .env.example .env
-```
-
-2. Edita `.env` con tus credenciales de PostgreSQL:
-
-```env
-PGHOST=localhost
-PGPORT=5432
-PGDATABASE=database_name
-PGUSER=tu_usuario
-PGPASSWORD=tu_password
-```
-
 ## Configuración en Claude Desktop
 
 Agrega la configuración del servidor MCP en tu archivo de configuración de Claude Desktop:

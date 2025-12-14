@@ -1,11 +1,11 @@
 {
-  "name": "postgres-julia-mcp",
+  "name": "postgres-mcp",
   "version": "1.0.0",
-  "description": "MCP server for read-only PostgreSQL queries on Julia database",
+  "description": "MCP server for read-only PostgreSQL queries",
   "type": "module",
   "main": "build/index.js",
   "bin": {
-    "postgres-julia-mcp": "build/index.js"
+    "postgres-mcp": "build/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -22,7 +22,7 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
-    "dotenv": "^16.4.5",
+    "dotenv": "^17.2.3",
     "pg": "^8.13.1",
     "zod": "^4.1.13"
   },
